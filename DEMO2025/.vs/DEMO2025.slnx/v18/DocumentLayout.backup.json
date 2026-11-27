@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\historyproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\historyproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\addeditpartnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\addeditpartnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\historyproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\historyproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\partnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\partnerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\partnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\partnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\pages\\addeditpartnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\pages\\addeditpartnerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|c:\\users\\wolf\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\demo2025\\demo2025\\demo2025\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C54331EE-2FB7-46BC-A139-36D00DA3E72B}|DEMO2025\\DEMO2025.csproj|solutionrelative:demo2025\\models\\partner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pages\\HistoryProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\HistoryProduct.xaml.cs",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\HistoryProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\HistoryProduct.xaml.cs",
+              "RelativeToolTip": "DEMO2025\\Pages\\HistoryProduct.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T21:12:07.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HistoryProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\HistoryProduct.xaml",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\HistoryProduct.xaml",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\HistoryProduct.xaml*",
+              "RelativeToolTip": "DEMO2025\\Pages\\HistoryProduct.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-26T21:06:51.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pages\\AddEditPartnerPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\AddEditPartnerPage.xaml.cs",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\AddEditPartnerPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\AddEditPartnerPage.xaml.cs",
+              "RelativeToolTip": "DEMO2025\\Pages\\AddEditPartnerPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:45:09.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEditPartnerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\AddEditPartnerPage.xaml",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\AddEditPartnerPage.xaml",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\AddEditPartnerPage.xaml",
+              "RelativeToolTip": "DEMO2025\\Pages\\AddEditPartnerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-26T20:36:28.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DEMO2025\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DEMO2025\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:27:58.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PartnerPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\PartnerPage.xaml.cs",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\PartnerPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\PartnerPage.xaml.cs",
+              "RelativeToolTip": "DEMO2025\\Pages\\PartnerPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA6wDcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:26:40.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartnerPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\PartnerPage.xaml",
+              "RelativeDocumentMoniker": "DEMO2025\\Pages\\PartnerPage.xaml",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Pages\\PartnerPage.xaml",
+              "RelativeToolTip": "DEMO2025\\Pages\\PartnerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-26T20:22:10.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Partner.cs",
+              "DocumentMoniker": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Models\\Partner.cs",
+              "RelativeDocumentMoniker": "DEMO2025\\Models\\Partner.cs",
+              "ToolTip": "C:\\Users\\Wolf\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\DEMO2025\\DEMO2025\\DEMO2025\\Models\\Partner.cs",
+              "RelativeToolTip": "DEMO2025\\Models\\Partner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T20:18:39.947Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
